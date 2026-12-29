@@ -1,0 +1,35 @@
+# Local database configuration (copy from includes/db_connect.example.php)
+includes/db_connect.php
+
+# Original phpMyAdmin dump containing personal/test records
+/hms_db.sql
+*.sql.bak
+*.bak
+
+# Runtime uploaded files (preserve empty folders with .gitkeep and .htaccess)
+uploads/profiles/*
+!uploads/profiles/.gitkeep
+uploads/facilities/*
+!uploads/facilities/.gitkeep
+!uploads/.htaccess
+
+# Local environment files and logs
+.env
+.env.*
+*.log
+
+# Third-party hero photo kept locally only (app loads from Pexels CDN)
+assets/images/landing-hero.jpg
+
+# Operating system metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+
+# IDE / editor configuration
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
